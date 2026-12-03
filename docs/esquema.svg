@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590">
+<rect width="1000" height="590" rx="18" fill="#f8fafc"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-weight="700" font-size="26" fill="#0f172a">Esquema de ligações — Monitoramento ambiental</text>
+<text x="40" y="76" font-family="Arial,sans-serif" font-size="14" fill="#64748b">Representação lógica dos sinais • A montagem e o roteamento exatos estão no diagram.json</text>
+<g font-family="Arial,sans-serif">
+<rect x="40" y="114" width="228" height="100" rx="12" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+<text x="62" y="147" font-size="19" font-weight="bold" fill="#1e3a8a">LDR</text>
+<text x="62" y="171" font-size="14" fill="#1e40af">Luminosidade</text>
+<text x="62" y="194" font-size="13" fill="#1e40af">AO → A0  ·  DO → D3</text>
+<rect x="40" y="253" width="228" height="100" rx="12" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+<text x="62" y="286" font-size="19" font-weight="bold" fill="#1e3a8a">NTC</text>
+<text x="62" y="310" font-size="14" fill="#1e40af">Temperatura</text>
+<text x="62" y="333" font-size="13" fill="#1e40af">OUT → A1</text>
+<rect x="40" y="392" width="228" height="100" rx="12" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+<text x="62" y="425" font-size="19" font-weight="bold" fill="#1e3a8a">PIR</text>
+<text x="62" y="449" font-size="14" fill="#1e40af">Movimento</text>
+<text x="62" y="472" font-size="13" fill="#1e40af">OUT → D2</text>
+<rect x="380" y="114" width="240" height="378" rx="15" fill="#0f5491" stroke="#073767" stroke-width="3"/>
+<text x="500" y="167" text-anchor="middle" font-size="28" font-weight="bold" fill="#fff">Arduino Uno</text>
+<text x="500" y="197" text-anchor="middle" font-size="16" fill="#e0f2fe">R3 • 5 V</text>
+<g font-size="16" fill="#fff">
+<text x="403" y="245">A0 / D3  ·  LDR</text>
+<text x="403" y="287">A1  ·  NTC</text>
+<text x="403" y="329">D2  ·  PIR</text>
+<text x="403" y="371">D9  ·  LED</text>
+<text x="403" y="413">D8  ·  Buzzer</text>
+</g>
+<rect x="720" y="158" width="235" height="120" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="743" y="193" font-size="19" font-weight="bold" fill="#92400e">LED vermelho</text>
+<text x="743" y="218" font-size="14" fill="#92400e">D9 → 220 Ω → ânodo</text>
+<text x="743" y="244" font-size="14" fill="#92400e">Cátodo → GND</text>
+<rect x="720" y="336" width="235" height="120" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="743" y="371" font-size="19" font-weight="bold" fill="#92400e">Buzzer</text>
+<text x="743" y="396" font-size="14" fill="#92400e">D8 → terminal 2</text>
+<text x="743" y="422" font-size="14" fill="#92400e">Terminal 1 → GND</text>
+</g>
+<g fill="none" stroke-width="3" stroke-linecap="round">
+<path d="M268 163 H324 V240 H380" stroke="#2563eb"/>
+<path d="M268 303 H350 V282 H380" stroke="#16a34a"/>
+<path d="M268 442 H335 V323 H380" stroke="#2563eb"/>
+<path d="M620 365 H672 V219 H720" stroke="#d97706"/>
+<path d="M620 410 H683 V397 H720" stroke="#d97706"/>
+</g>
+<rect x="40" y="524" width="915" height="42" rx="10" fill="#e2e8f0"/>
+<text x="56" y="550" font-family="Arial,sans-serif" font-size="15" fill="#334155">Alimentação: LDR, NTC e PIR → VCC em 5 V e GND comum  •  LED e buzzer retornam ao GND</text>
+</svg>
