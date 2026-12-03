@@ -21,13 +21,13 @@ A partir das leituras, o programa executa duas regras independentes:
 1. **Iluminação automática:** acende o LED quando há **movimento e o ambiente está escuro**.
 2. **Alerta térmico:** ativa o buzzer quando a temperatura é **maior ou igual a 30 °C**.
 
-O monitor serial apresenta as leituras e os estados a cada **500 ms**, usando \`millis()\` em vez de \`delay()\`.
+O monitor serial apresenta as leituras e os estados a cada **500 ms**, usando `millis()` em vez de `delay()`.
 
 ## Esquema de montagem
 
 ![Esquema lógico de montagem e ligações](docs/esquema.svg)
 
-> O desenho acima representa o circuito em nível lógico. As **posições dos componentes e os fios reais da simulação** são definidos em [\`diagram.json\`](diagram.json). O mapa detalhado dos pinos está em [\`docs/ligacoes.md\`](docs/ligacoes.md).
+> O desenho acima representa o circuito em nível lógico. As **posições dos componentes e os fios reais da simulação** são definidos em [`diagram.json`](diagram.json). O mapa detalhado dos pinos está em [`docs/ligacoes.md`](docs/ligacoes.md).
 
 ## Componentes utilizados
 
@@ -89,7 +89,7 @@ Os pinos digitais e a polaridade dos atuadores estão representados no [esquema 
 5. Ative a simulação de movimento no PIR.
 6. Aumente a temperatura do NTC para 35 °C ou mais e observe o buzzer.
 
-Para importar o projeto em outra conta do Wokwi, crie um projeto Arduino Uno e substitua os arquivos \`diagram.json\` e \`sketch.ino\` pelos disponíveis neste repositório.
+Para importar o projeto em outra conta do Wokwi, crie um projeto Arduino Uno e substitua os arquivos `diagram.json` e `sketch.ino` pelos disponíveis neste repositório.
 
 ## Demonstração e testes
 
@@ -102,19 +102,19 @@ Para importar o projeto em outra conta do Wokwi, crie um projeto Arduino Uno e s
 | Temperatura a partir de 30 °C | Buzzer ligado |
 | Leitura serial | Atualização a cada 500 ms |
 
-Na gravação de tela realizada durante o desenvolvimento (**19/11/2026**), foram observados registros de \`Escuro: SIM\`, \`Movimento: SIM\`, \`LED: LIGADO\` e alarme ligado com temperatura de aproximadamente **80,1 °C**. Isso documenta a versão demonstrada na gravação, mas a simulação deve ser conferida novamente após quaisquer alterações nos arquivos.
+Na gravação de tela realizada durante o desenvolvimento (**19/11/2026**), foram observados registros de `Escuro: SIM`, `Movimento: SIM`, `LED: LIGADO` e alarme ligado com temperatura de aproximadamente **80,1 °C**. Isso documenta a versão demonstrada na gravação, mas a simulação deve ser conferida novamente após quaisquer alterações nos arquivos.
 
 Consulte o [roteiro detalhado de testes](docs/testes.md).
 
 ### Imagens e vídeo
 
-O esquema de ligações acima está disponível no próprio repositório. **Capturas de tela do circuito final e da simulação devem ser adicionadas à pasta \`imagens/\`** para complementar a documentação exigida.
+O esquema de ligações acima está disponível no próprio repositório. **Capturas de tela do circuito final e da simulação devem ser adicionadas à pasta `imagens/`** para complementar a documentação exigida.
 
 **Vídeo demonstrativo:** gravado durante o desenvolvimento; adicionar aqui um link público ou anexar o arquivo diretamente à entrega no Microsoft Teams.
 
 ## Estrutura do repositório
 
-\`\`\`text
+```text
 arduino-monitoramento-ambiental/
 ├── README.md              # Apresentação e documentação
 ├── diagram.json           # Componentes, posições e fios no Wokwi
@@ -123,7 +123,7 @@ arduino-monitoramento-ambiental/
     ├── esquema.svg        # Esquema lógico das conexões
     ├── ligacoes.md        # Mapa detalhado de pinos
     └── testes.md          # Roteiro e critérios de validação
-\`\`\`
+```
 
 ## Entrega da atividade
 
