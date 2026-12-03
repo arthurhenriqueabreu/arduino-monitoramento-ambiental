@@ -1,0 +1,224 @@
+{
+  "version": 1,
+  "author": "Projeto acadêmico - Arthur Henrique Abreu e Matheus Fonte",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 240,
+      "left": 315,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "ldr",
+      "top": 254,
+      "left": 40,
+      "attrs": {
+        "lux": "500"
+      }
+    },
+    {
+      "type": "wokwi-ntc-temperature-sensor",
+      "id": "ntc",
+      "top": 444,
+      "left": 40,
+      "attrs": {
+        "temperature": "24"
+      }
+    },
+    {
+      "type": "wokwi-pir-motion-sensor",
+      "id": "pir",
+      "top": 28,
+      "left": 60,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "resistor_led",
+      "top": 135,
+      "left": 750,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led",
+      "top": 34,
+      "left": 750,
+      "attrs": {
+        "color": "red",
+        "label": "Luz automatica"
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "buzzer",
+      "top": 318,
+      "left": 755,
+      "attrs": {
+        "volume": "0.5"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "uno:5V",
+      "ntc:VCC",
+      "red",
+      [
+        "v70",
+        "h-225",
+        "*",
+        "h75"
+      ]
+    ],
+    [
+      "ntc:VCC",
+      "ldr:VCC",
+      "red",
+      [
+        "h75",
+        "*",
+        "h35"
+      ]
+    ],
+    [
+      "ldr:VCC",
+      "pir:VCC",
+      "red",
+      [
+        "h35",
+        "*",
+        "h155"
+      ]
+    ],
+    [
+      "uno:GND.1",
+      "ntc:GND",
+      "black",
+      [
+        "v96",
+        "h-210",
+        "*",
+        "h95"
+      ]
+    ],
+    [
+      "ntc:GND",
+      "ldr:GND",
+      "black",
+      [
+        "h95",
+        "*",
+        "h55"
+      ]
+    ],
+    [
+      "ldr:GND",
+      "pir:GND",
+      "black",
+      [
+        "h55",
+        "*",
+        "h170"
+      ]
+    ],
+    [
+      "ldr:AO",
+      "uno:A0",
+      "green",
+      [
+        "v200",
+        "h110",
+        "*",
+        "v52"
+      ]
+    ],
+    [
+      "ldr:DO",
+      "uno:3",
+      "blue",
+      [
+        "v-92",
+        "h140",
+        "*",
+        "v-55"
+      ]
+    ],
+    [
+      "ntc:OUT",
+      "uno:A1",
+      "green",
+      [
+        "v85",
+        "h145",
+        "*",
+        "v83"
+      ]
+    ],
+    [
+      "pir:OUT",
+      "uno:2",
+      "blue",
+      [
+        "v35",
+        "h185",
+        "*",
+        "v-80"
+      ]
+    ],
+    [
+      "uno:9",
+      "resistor_led:1",
+      "orange",
+      [
+        "v-62",
+        "h245",
+        "*",
+        "v40"
+      ]
+    ],
+    [
+      "resistor_led:2",
+      "led:A",
+      "orange",
+      []
+    ],
+    [
+      "led:C",
+      "buzzer:1",
+      "black",
+      [
+        "h72",
+        "*",
+        "h65"
+      ]
+    ],
+    [
+      "uno:8",
+      "buzzer:2",
+      "orange",
+      [
+        "v-42",
+        "h190",
+        "v140",
+        "*",
+        "h-25"
+      ]
+    ],
+    [
+      "buzzer:1",
+      "uno:GND.2",
+      "black",
+      [
+        "v70",
+        "*",
+        "v32"
+      ]
+    ]
+  ]
+}
