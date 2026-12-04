@@ -36,6 +36,12 @@ O LDR utilizado no Wokwi já possui os componentes necessários no módulo, por 
 
 O circuito foi montado no Wokwi, utilizando o arquivo `diagram.json` para definir a posição dos componentes e os fios.
 
+### Circuito montado no Wokwi
+
+A imagem abaixo mostra a organização final dos componentes, com os sensores à esquerda, o Arduino no centro e os atuadores à direita.
+
+![Circuito de monitoramento ambiental montado no Wokwi](imagens/circuito-final.webp)
+
 ![Esquema das ligações](docs/esquema.svg)
 
 | Componente | Ligação com o Arduino |
@@ -107,4 +113,4 @@ O roteiro completo está em [`docs/testes.md`](docs/testes.md).
 | [`docs/ligacoes.md`](docs/ligacoes.md) | Detalhes da montagem |
 | [`docs/testes.md`](docs/testes.md) | Procedimentos de teste |
 
-A gravação demonstrativa foi feita durante o desenvolvimento e pode ser anexada à entrega no Microsoft Teams. As capturas de tela do circuito final e dos testes ainda precisam ser incluídas na documentação.
+A gravação demonstrativa foi feita durante o desenvolvimento e deve ser anexada à entrega no Microsoft Teams. A imagem do circuito montado está disponível na seção de montagem.
